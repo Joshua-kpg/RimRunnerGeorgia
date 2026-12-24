@@ -26940,6 +26940,21 @@
    "state": "applied",
    "winner": "away"
   },
+  "b6612726-b9a4-42e4-89b9-f6b5413dfd84": {
+   "awayMp": "f8a36ec6-bdf3-4a11-bc90-742fbe48e754",
+   "awayScore": 62,
+   "date": "2026-12-22",
+   "forfeit": false,
+   "gameId": "ga26-x244",
+   "gameType": "non-conference",
+   "homeMp": "32085f06-f50e-4d55-8095-48d2d349a264",
+   "homeScore": 64,
+   "neutral": true,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "home"
+  },
   "b69ca348-5b4f-4268-ae32-8ffb3bdae457": {
    "awayMp": "6e9d473e-0e85-4e50-af17-62808763feee",
    "awayScore": 59,
